@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dra. Madaí Becerra · Estomatóloga y Ortodoncista</title>
+
+  <!-- ======================================================
+       SEO & META TAGS para Open Graph (WhatsApp / Facebook)
+       ====================================================== -->
+  <meta name="description" content="Dra. Madaí Becerra — Estomatóloga y Ortodoncista con técnicas innovadoras, calidez humana y años de experiencia transformando sonrisas en Puebla." />
+  <meta name="keywords" content="ortodoncista Puebla, estomatóloga Puebla, ortodoncia invisible, Dra. Madaí Becerra" />
+  <meta name="author" content="Dra. Madaí Becerra" />
+
+  <!-- Open Graph (Facebook / WhatsApp preview) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.dra-madai-becerra.com/" />
+  <meta property="og:title" content="Dra. Madaí Becerra · Estomatóloga y Ortodoncista" />
+  <meta property="og:description" content="Técnicas innovadoras de ortodoncia, calidez humana y años de experiencia transformando sonrisas en Puebla." />
+  <meta property="og:image" content="assets/og-preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Dra. Madaí Becerra" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dra. Madaí Becerra · Estomatóloga y Ortodoncista" />
+  <meta name="twitter:description" content="Técnicas innovadoras de ortodoncia, calidez humana y años de experiencia en Puebla." />
+  <meta name="twitter:image" content="assets/og-preview.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo-mb.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==============================
+       VARIABLES & RESET
+       ============================== */
+    :root {
+      --navy:       #003366;
+      --navy-light: #004080;
+      --teal:       #40E0D0;
+      --teal-dark:  #2bbdb0;
+      --gold:       #FFDAB9;
+      --gold-dark:  #f0c49a;
+      --white:      #FFFFFF;
+      --off-white:  #f8f9fc;
+      --gray:       #6b7280;
+      --gray-light: #e8edf3;
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body:    'Jost', sans-serif;
+      --radius:     14px;
+      --shadow:     0 8px 40px rgba(0,51,102,.10);
+      --shadow-md:  0 4px 20px rgba(0,51,102,.13);
+      --transition: .35s cubic-bezier(.4,0,.2,1);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      color: var(--navy);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ==============================
+       UTILITIES
+       ============================== */
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--navy);
+    }
+    .section-title span { color: var(--teal); }
+    .section-subtitle {
+      font-size: 1rem;
+      color: var(--gray);
+      max-width: 560px;
+      margin-top: .6rem;
+    }
+    .tag {
+      display: inline-block;
+      background: rgba(64,224,208,.15);
+      color: var(--teal-dark);
+      border: 1px solid rgba(64,224,208,.35);
+      border-radius: 50px;
+      padding: .25rem .9rem;
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .8rem 1.8rem;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: .95rem;
+      cursor: pointer;
+      transition: var(--transition);
+      border: 2px solid transparent;
+    }
+    .btn-primary {
+      background: var(--teal);
+      color: var(--navy);
+    }
+    .btn-primary:hover { background: var(--teal-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(64,224,208,.4); }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255,255,255,.5);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,.1); transform: translateY(-2px); }
+    .btn-navy {
+      background: var(--navy);
+      color: var(--white);
+    }
+    .btn-navy:hover { background: var(--navy-light); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .fade-in {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .js-ready .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ==============================
+       HEADER / NAV
+       ============================== */
+    #header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 999;
+      transition: background var(--transition), box-shadow var(--transition), padding var(--transition);
+      padding: 1.2rem 0;
+    }
+    #header.scrolled {
+      background: rgba(255,255,255,.97);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0,51,102,.1);
+      padding: .8rem 0;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+    }
+    .logo-wrap img { height: 52px; width: auto; }
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .logo-text strong {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+    .logo-text span {
+      font-size: .7rem;
+      color: var(--teal-dark);
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    #header.scrolled .logo-text strong,
+    #header.scrolled .logo-text span { color: inherit; }
+    #header:not(.scrolled) .logo-text strong { color: var(--white); }
+    #header:not(.scrolled) .logo-text span { color: var(--teal); }
+
+    nav ul {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+    nav a {
+      font-weight: 500;
+      font-size: .9rem;
+      letter-spacing: .02em;
+      transition: color var(--transition);
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0;
+      width: 0; height: 2px;
+      background: var(--teal);
+      transition: width var(--transition);
+      border-radius: 2px;
+    }
+    nav a:hover::after, nav a.active::after { width: 100%; }
+    #header:not(.scrolled) nav a { color: rgba(255,255,255,.9); }
+    #header:not(.scrolled) nav a:hover { color: var(--teal); }
+    #header.scrolled nav a { color: var(--navy); }
+    #header.scrolled nav a:hover { color: var(--teal-dark); }
+
+    .nav-cta { margin-left: .5rem; }
+    #header:not(.scrolled) .nav-cta { background: var(--teal); color: var(--navy); }
+    #header.scrolled .nav-cta { background: var(--navy); color: var(--white); }
+    #header .nav-cta:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+    #header.scrolled .hamburger span { background: var(--navy); }
+
+    /* ==============================
+       HERO
+       ============================== */
+    #hero {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--navy);
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 65% 50%, rgba(64,224,208,.12) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 70% at 10% 80%, rgba(255,218,185,.08) 0%, transparent 60%);
+    }
+    .hero-bg-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+      background-size: 50px 50px;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      min-height: 100vh;
+      padding: 7rem 0 4rem;
+    }
+    .hero-content { }
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero-eyebrow .line {
+      width: 40px; height: 2px;
+      background: var(--teal);
+      border-radius: 2px;
+    }
+    .hero-eyebrow span {
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--teal);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 5.5vw, 4rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 1.4rem;
+    }
+    .hero-title .highlight {
+      color: var(--teal);
+      font-style: italic;
+    }
+    .hero-desc {
+      color: rgba(255,255,255,.72);
+      font-size: 1.08rem;
+      max-width: 440px;
+      margin-bottom: 2.2rem;
+      line-height: 1.8;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,.1);
+    }
+    .stat-item { }
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+    }
+    .stat-num span { color: var(--teal); }
+    .stat-label {
+      font-size: .8rem;
+      color: rgba(255,255,255,.55);
+      margin-top: .2rem;
+      letter-spacing: .04em;
+    }
+    .hero-image-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+    .hero-image-bg {
+      position: absolute;
+      bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 420px; height: 480px;
+      background: linear-gradient(160deg, rgba(64,224,208,.18), rgba(64,224,208,.04));
+      border-radius: 50% 50% 0 0;
+      border: 1px solid rgba(64,224,208,.2);
+    }
+    .hero-image-card {
+      position: relative;
+      z-index: 2;
+      border-radius: 24px 24px 0 0;
+      overflow: hidden;
+      width: 380px;
+      box-shadow: 0 30px 80px rgba(0,0,0,.4);
+    }
+    .hero-image-card img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      object-position: top center;
+    }
+    .hero-badge {
+      position: absolute;
+      bottom: 2rem;
+      left: -1.5rem;
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: .9rem 1.2rem;
+      box-shadow: 0 10px 40px rgba(0,0,0,.25);
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      z-index: 3;
+    }
+    .hero-badge-icon {
+      width: 42px; height: 42px;
+      background: rgba(64,224,208,.15);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+    .hero-badge-text strong {
+      display: block;
+      font-size: .9rem;
+      color: var(--navy);
+      font-weight: 700;
+    }
+    .hero-badge-text span {
+      font-size: .72rem;
+      color: var(--gray);
+    }
+    .hero-badge-2 {
+      position: absolute;
+      top: 2rem;
+      right: -1.5rem;
+      background: var(--navy);
+      border: 1px solid rgba(64,224,208,.3);
+      border-radius: var(--radius);
+      padding: .9rem 1.2rem;
+      z-index: 3;
+    }
+    .hero-badge-2 strong {
+      display: block;
+      font-size: .9rem;
+      color: var(--teal);
+      font-weight: 700;
+    }
+    .hero-badge-2 span {
+      font-size: .72rem;
+      color: rgba(255,255,255,.6);
+    }
+
+    /* ==============================
+       ABOUT
+       ============================== */
+    #sobre-mi {
+      padding: 7rem 0;
+      background: var(--white);
+    }
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .about-image-wrap {
+      position: relative;
+    }
+    .about-image-outer {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .about-image-outer img {
+      width: 100%;
+      height: 580px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .about-deco-rect {
+      position: absolute;
+      top: -1.5rem;
+      left: -1.5rem;
+      width: 100%;
+      height: 100%;
+      border: 2px solid rgba(64,224,208,.3);
+      border-radius: 24px;
+      z-index: -1;
+    }
+    .about-gold-badge {
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1.5rem;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: var(--radius);
+      padding: 1.2rem 1.5rem;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+    .about-gold-badge strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 2rem;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .about-gold-badge span {
+      font-size: .75rem;
+      color: var(--navy);
+      opacity: .75;
+      font-weight: 600;
+    }
+    .about-content .tag { }
+    .about-body {
+      margin-top: 1.5rem;
+    }
+    .about-body p {
+      color: var(--gray);
+      margin-bottom: 1rem;
+      font-size: 1.02rem;
+    }
+    .about-values {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .value-card {
+      background: var(--off-white);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.2rem;
+      border-left: 3px solid var(--teal);
+      transition: var(--transition);
+    }
+    .value-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .value-card strong {
+      display: block;
+      font-size: .95rem;
+      color: var(--navy);
+      margin-bottom: .2rem;
+    }
+    .value-card p {
+      font-size: .82rem;
+      color: var(--gray);
+      margin: 0;
+    }
+
+    /* ==============================
+       SERVICES
+       ============================== */
+    #servicios {
+      padding: 7rem 0;
+      background: var(--off-white);
+      position: relative;
+      overflow: hidden;
+    }
+    #servicios::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(64,224,208,.08), transparent 70%);
+    }
+    .services-header { margin-bottom: 3.5rem; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(0,51,102,.04);
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--teal), var(--teal-dark));
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+    .service-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,51,102,.15); }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon {
+      width: 56px; height: 56px;
+      background: rgba(64,224,208,.12);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin-bottom: 1.2rem;
+      transition: var(--transition);
+    }
+    .service-card:hover .service-icon { background: rgba(64,224,208,.22); transform: scale(1.08); }
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      color: var(--navy);
+      margin-bottom: .6rem;
+    }
+    .service-card p {
+      font-size: .88rem;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    /* ==============================
+       ORTODONCIA INNOVADORA
+       ============================== */
+    #ortodoncia {
+      padding: 7rem 0;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+    }
+    #ortodoncia::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 10% 50%, rgba(64,224,208,.08) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 60% at 90% 20%, rgba(255,218,185,.05) 0%, transparent 60%);
+    }
+    .ortodoncia-inner {
+      position: relative;
+      z-index: 2;
+    }
+    .ortodoncia-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+    .ortodoncia-header .section-title { color: var(--white); }
+    .ortodoncia-header .section-subtitle { color: rgba(255,255,255,.6); margin: .8rem auto 0; }
+    .tecnicas-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .tecnica-card {
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(64,224,208,.18);
+      border-radius: 20px;
+      padding: 2.2rem 1.8rem;
+      transition: var(--transition);
+      position: relative;
+    }
+    .tecnica-card:hover {
+      background: rgba(64,224,208,.08);
+      border-color: rgba(64,224,208,.4);
+      transform: translateY(-5px);
+    }
+    .tecnica-num {
+      font-family: var(--font-display);
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: rgba(64,224,208,.15);
+      line-height: 1;
+      margin-bottom: .5rem;
+    }
+    .tecnica-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--teal);
+      margin-bottom: .8rem;
+    }
+    .tecnica-card p {
+      font-size: .88rem;
+      color: rgba(255,255,255,.65);
+      line-height: 1.7;
+    }
+    .ortodoncia-cta {
+      text-align: center;
+      margin-top: 3.5rem;
+    }
+
+    /* ==============================
+       TESTIMONIALS
+       ============================== */
+    #testimonios {
+      padding: 7rem 0;
+      background: var(--white);
+    }
+    .testimonios-header { margin-bottom: 3.5rem; }
+    .testimonios-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .testimonio-card {
+      background: var(--off-white);
+      border-radius: 20px;
+      padding: 2rem;
+      border: 1px solid rgba(0,51,102,.06);
+      transition: var(--transition);
+      position: relative;
+    }
+    .testimonio-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .quote-mark {
+      font-family: var(--font-display);
+      font-size: 4rem;
+      color: rgba(64,224,208,.3);
+      line-height: .8;
+      margin-bottom: .5rem;
+    }
+    .testimonio-text {
+      font-size: .93rem;
+      color: var(--gray);
+      line-height: 1.75;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+    }
+    .testimonio-author {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+    }
+    .author-avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: rgba(64,224,208,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+    .author-info strong {
+      display: block;
+      font-size: .9rem;
+      color: var(--navy);
+    }
+    .author-info span {
+      font-size: .78rem;
+      color: var(--gray);
+    }
+    .stars {
+      color: #f59e0b;
+      font-size: .85rem;
+      margin-top: .3rem;
+      margin-bottom: 1rem;
+    }
+
+    /* ==============================
+       CONTACTO
+       ============================== */
+    #contacto {
+      padding: 7rem 0;
+      background: var(--off-white);
+    }
+    .contacto-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+    .contacto-content .section-title { margin-bottom: .8rem; }
+    .contacto-body {
+      color: var(--gray);
+      margin-bottom: 2.5rem;
+      font-size: 1rem;
+    }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .contact-icon {
+      width: 46px; height: 46px;
+      min-width: 46px;
+      background: var(--navy);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      color: var(--teal);
+    }
+    .contact-item-text strong {
+      display: block;
+      font-size: .9rem;
+      color: var(--navy);
+      margin-bottom: .1rem;
+    }
+    .contact-item-text span, .contact-item-text a {
+      font-size: .9rem;
+      color: var(--gray);
+      transition: color var(--transition);
+    }
+    .contact-item-text a:hover { color: var(--teal-dark); }
+    .ubicaciones {
+      margin-top: 2rem;
+    }
+    .ubicaciones h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--navy);
+      margin-bottom: 1.2rem;
+    }
+    .ubicacion-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(0,51,102,.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      transition: var(--transition);
+    }
+    .ubicacion-card:hover { box-shadow: var(--shadow); transform: translateX(4px); }
+    .ubicacion-card span {
+      font-size: .9rem;
+      color: var(--navy);
+      font-weight: 500;
+    }
+    .ubicacion-card a {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      font-size: .82rem;
+      color: var(--teal-dark);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .contacto-form {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow);
+    }
+    .contacto-form h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      color: var(--navy);
+      margin-bottom: 1.5rem;
+    }
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+    .form-group label {
+      display: block;
+      font-size: .83rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: .4rem;
+      letter-spacing: .03em;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: .85rem 1rem;
+      border: 1.5px solid var(--gray-light);
+      border-radius: 10px;
+      font-family: var(--font-body);
+      font-size: .93rem;
+      color: var(--navy);
+      background: var(--off-white);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(64,224,208,.15);
+      background: var(--white);
+    }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-submit {
+      width: 100%;
+      padding: 1rem;
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .6rem;
+    }
+    .form-submit:hover { background: var(--teal); color: var(--navy); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(64,224,208,.4); }
+
+    /* WA Float Button */
+    .wa-float {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 998;
+      background: #25D366;
+      color: var(--white);
+      border-radius: 50px;
+      padding: .9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      font-weight: 600;
+      font-size: .9rem;
+      box-shadow: 0 8px 30px rgba(37,211,102,.5);
+      transition: var(--transition);
+      animation: pulse-wa 3s infinite;
+    }
+    .wa-float:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 40px rgba(37,211,102,.6); }
+    @keyframes pulse-wa {
+      0%, 100% { box-shadow: 0 8px 30px rgba(37,211,102,.5); }
+      50% { box-shadow: 0 8px 45px rgba(37,211,102,.75); }
+    }
+    .wa-icon { font-size: 1.3rem; }
+
+    /* ==============================
+       FOOTER
+       ============================== */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,.65);
+      padding: 4rem 0 2rem;
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .footer-brand .logo-wrap { margin-bottom: 1rem; }
+    .footer-brand p {
+      font-size: .88rem;
+      line-height: 1.7;
+      max-width: 280px;
+    }
+    .footer-col h4 {
+      color: var(--white);
+      font-size: .9rem;
+      font-weight: 600;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+    }
+    .footer-col ul li { margin-bottom: .6rem; }
+    .footer-col ul li a {
+      font-size: .88rem;
+      color: rgba(255,255,255,.55);
+      transition: color var(--transition);
+    }
+    .footer-col ul li a:hover { color: var(--teal); }
+    .footer-bottom {
+      padding-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-bottom p { font-size: .82rem; }
+    .social-links {
+      display: flex;
+      gap: .8rem;
+    }
+    .social-link {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .9rem;
+      color: rgba(255,255,255,.65);
+      transition: var(--transition);
+    }
+    .social-link:hover { background: var(--teal); color: var(--navy); border-color: var(--teal); }
+
+    /* ==============================
+       RESPONSIVE
+       ============================== */
+    @media (max-width: 1024px) {
+      .services-grid, .tecnicas-grid, .testimonios-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .hero-inner { grid-template-columns: 1fr; text-align: center; padding-top: 8rem; gap: 2rem; }
+      .hero-content { order: 2; }
+      .hero-image-wrap { order: 1; }
+      .hero-eyebrow { justify-content: center; }
+      .hero-btns { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .hero-image-card { width: 280px; }
+      .hero-image-card img { height: 360px; }
+      .hero-badge { left: 0; bottom: 1rem; }
+      .hero-badge-2 { right: 0; top: 1rem; }
+      .about-inner, .contacto-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .about-image-wrap { max-width: 420px; margin: 0 auto; }
+      .about-image-outer img { height: 420px; }
+      .services-grid, .tecnicas-grid, .testimonios-grid { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
+      nav ul { display: none; }
+      nav ul.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--white); padding: 1.5rem 2rem; gap: 1.2rem; box-shadow: 0 20px 40px rgba(0,0,0,.1); }
+      nav ul.open a { color: var(--navy); }
+      .hamburger { display: flex; }
+      .about-values { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    /* ==============================
+       DIVIDERS
+       ============================== */
+    .wave-divider {
+      line-height: 0;
+      overflow: hidden;
+    }
+    .wave-divider svg { display: block; width: 100%; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#inicio" class="logo-wrap">
+          <img src="assets/logo-mb.png" alt="Dra. Madaí Becerra Logo" />
+          <div class="logo-text">
+            <strong>Dra. Madaí Becerra</strong>
+            <span>Estomatóloga &amp; Ortodoncista</span>
+          </div>
+        </a>
+        <nav>
+          <ul id="nav-list">
+            <li><a href="#sobre-mi">Sobre Mí</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#ortodoncia">Ortodoncia</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li>
+              <a href="https://wa.me/522221743723?text=Hola%20Dra.%20Madaí,%20me%20gustaría%20agendar%20una%20cita."
+                 class="btn btn-primary nav-cta" target="_blank" rel="noopener">
+                📅 Agendar Cita
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="inicio" style="position:relative">
+    <div id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-bg-grid"></div>
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-content fade-in">
+            <div class="hero-eyebrow">
+              <div class="line"></div>
+              <span>Estomatóloga &amp; Ortodoncista · Puebla</span>
+            </div>
+            <h1 class="hero-title">
+              Tu sonrisa<br>
+              merece manos<br>
+              <em class="highlight">expertas y cálidas</em>
+            </h1>
+            <p class="hero-desc">
+              Especialista en Ortodoncia y Estomatología con atención para toda la familia —
+              niños desde 6 años, jóvenes, adultos y adultos mayores. Técnicas innovadoras como
+              el sistema Carriere, autoligado y alineadores invisibles para que logres
+              la sonrisa que te haga sentir cómodo y feliz.
+            </p>
+            <div class="hero-btns">
+              <a href="https://wa.me/522221743723?text=Hola%20Dra.%20Madaí,%20me%20gustaría%20agendar%20una%20cita."
+                 class="btn btn-primary" target="_blank" rel="noopener">
+                💬 Escríbeme por WhatsApp
+              </a>
+              <a href="#sobre-mi" class="btn btn-outline">Conocer más</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-num">6<span>+</span></div>
+                <div class="stat-label">Años de edad mínima</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">4</div>
+                <div class="stat-label">Sistemas de ortodoncia</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">2</div>
+                <div class="stat-label">Consultorios en Puebla</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image-wrap fade-in" style="transition-delay:.2s">
+            <div class="hero-image-bg"></div>
+            <div class="hero-image-card">
+              <img src="assets/foto-doctora.jpg" alt="Dra. Madaí Becerra — Estomatóloga y Ortodoncista" />
+            </div>
+            <div class="hero-badge">
+              <div class="hero-badge-icon">✨</div>
+              <div class="hero-badge-text">
+                <strong>Técnicas Innovadoras</strong>
+                <span>Ortodoncia de vanguardia</span>
+              </div>
+            </div>
+            <div class="hero-badge-2">
+              <strong>⭐ 5.0</strong>
+              <span>Calificación promedio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wave-divider">
+      <svg viewBox="0 0 1440 70" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,70 L0,70 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE MÍ ===================== -->
+  <section id="sobre-mi">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-image-wrap fade-in">
+          <div class="about-image-outer">
+            <img src="assets/foto-doctora.jpg" alt="Dra. Madaí Becerra" />
+          </div>
+          <div class="about-deco-rect"></div>
+          <div class="about-gold-badge">
+            <strong>∞</strong>
+            <span>Vocación de servicio</span>
+          </div>
+        </div>
+        <div class="about-content fade-in" style="transition-delay:.15s">
+          <div class="tag">Sobre Mí</div>
+          <h2 class="section-title">Una profesional con <span>corazón y vocación</span></h2>
+          <div class="about-body">
+            <p>
+              Soy la <strong>Dra. Madaí Becerra</strong>, Estomatóloga y Ortodoncista con una
+              profunda vocación de servicio. Mi objetivo es simple pero poderoso: darte una
+              <strong>sonrisa que te haga sentir cómoda, segura y feliz</strong>.
+            </p>
+            <p>
+              Ofrezco materiales de primera calidad, manejo estricto de higiene y esterilización,
+              y precios accesibles y competitivos, porque creo que una buena atención dental
+              debe estar al alcance de todos. Atiendo a <strong>toda la familia</strong>:
+              niños desde los 6 años, jóvenes, adultos y adultos mayores.
+            </p>
+            <p>
+              Fuera del consultorio, soy ante todo madre de familia. Esa experiencia de vida
+              me enseña cada día a tratar a cada paciente con la misma paciencia, empatía
+              y cariño que dedico a los míos. Quienes me conocen saben que esos valores
+              no los dejo en casa — los traigo a cada consulta.
+            </p>
+          </div>
+          <div class="about-values">
+            <div class="value-card">
+              <strong>💛 Calidez Humana</strong>
+              <p>Cada paciente es recibido con empatía genuina y trato familiar en todo momento.</p>
+            </div>
+            <div class="value-card">
+              <strong>✅ Materiales de Calidad</strong>
+              <p>Solo materiales de primera calidad con estricto protocolo de higiene y esterilización.</p>
+            </div>
+            <div class="value-card">
+              <strong>💲 Precios Accesibles</strong>
+              <p>Tarifas competitivas porque una sonrisa sana debe estar al alcance de todos.</p>
+            </div>
+            <div class="value-card">
+              <strong>👨‍👩‍👧 Para Toda la Familia</strong>
+              <p>Atención para niños desde 6 años, jóvenes, adultos y adultos mayores.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICIOS ===================== -->
+  <section id="servicios">
+    <div class="container">
+      <div class="services-header fade-in">
+        <div class="tag">Servicios</div>
+        <h2 class="section-title">Todo lo que tu salud<br><span>bucal necesita</span></h2>
+        <p class="section-subtitle">Atención integral en Estomatología y Ortodoncia para toda la familia. Diagnóstico preciso, materiales de primera calidad y precios accesibles.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon">🦷</div>
+          <h3>Ortodoncia y Ortopedia</h3>
+          <p>Tratamientos para niños desde 6 años, jóvenes y adultos. Ortopedia funcional para guiar el desarrollo correcto de los maxilares desde temprana edad.</p>
+        </div>
+        <div class="service-card fade-in" style="transition-delay:.1s">
+          <div class="service-icon">😁</div>
+          <h3>Resinas y Amalgamas</h3>
+          <p>Restauraciones estéticas y funcionales de operatoria dental con materiales de alta calidad para devolver la integridad de tus dientes.</p>
+        </div>
+        <div class="service-card fade-in" style="transition-delay:.2s">
+          <div class="service-icon">✨</div>
+          <h3>Coronas y Puentes</h3>
+          <p>Rehabilitación dental con coronas fijas, puentes fijos y removibles para recuperar tu función masticatoria y tu estética.</p>
+        </div>
+        <div class="service-card fade-in" style="transition-delay:.1s">
+          <div class="service-icon">🪥</div>
+          <h3>Profilaxis Dental</h3>
+          <p>Limpieza dental profesional para mantener tus encías y dientes sanos. El primer paso para una boca en óptimas condiciones.</p>
+        </div>
+        <div class="service-card fade-in" style="transition-delay:.2s">
+          <div class="service-icon">🔧</div>
+          <h3>Reconstrucción de Muñones</h3>
+          <p>Reconstrucción de piezas dentales severamente dañadas como base sólida para coronas y rehabilitaciones más complejas.</p>
+        </div>
+        <div class="service-card fade-in" style="transition-delay:.3s">
+          <div class="service-icon">🩺</div>
+          <h3>Exodoncia y Cirugía</h3>
+          <p>Extracciones dentales y remoción quirúrgica de terceros molares (muelas del juicio) con técnica segura y manejo del dolor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ORTODONCIA INNOVADORA ===================== -->
+  <section id="ortodoncia">
+    <div class="ortodoncia-inner">
+      <div class="container">
+        <div class="ortodoncia-header fade-in">
+          <div class="tag">Ortodoncia Avanzada</div>
+          <h2 class="section-title">Técnicas que <span>marcan la diferencia</span></h2>
+          <p class="section-subtitle">
+            Utilizo los sistemas más avanzados disponibles: arco recto, sistema Roth, sistema Carriere,
+            autoligado y alineadores invisibles — eligiendo el más adecuado para cada paciente.
+          </p>
+        </div>
+        <div class="tecnicas-grid">
+          <div class="tecnica-card fade-in">
+            <div class="tecnica-num">01</div>
+            <h3>Sistema Carriere &amp; Autoligado</h3>
+            <p>
+              El sistema Carriere Motion permite corregir la mordida antes de poner brackets, reduciendo
+              significativamente los tiempos de tratamiento. Los brackets de autoligado trabajan
+              con menor fricción para mayor comodidad y precisión.
+            </p>
+          </div>
+          <div class="tecnica-card fade-in" style="transition-delay:.15s">
+            <div class="tecnica-num">02</div>
+            <h3>Alineadores Invisibles</h3>
+            <p>
+              Ortodoncia discreta y removible. Los alineadores invisibles son la opción ideal
+              para adultos y jóvenes que prefieren corregir su mordida sin brackets visibles,
+              manteniendo su imagen durante todo el tratamiento.
+            </p>
+          </div>
+          <div class="tecnica-card fade-in" style="transition-delay:.3s">
+            <div class="tecnica-num">03</div>
+            <h3>Diagnóstico Cefalométrico Completo</h3>
+            <p>
+              Antes de cualquier tratamiento realizo una evaluación clínica completa con radiografías,
+              modelos de estudio y análisis cefalométrico. El plan de tratamiento se presenta
+              al paciente con toda claridad antes de comenzar.
+            </p>
+          </div>
+        </div>
+        <div class="ortodoncia-cta fade-in">
+          <a href="https://wa.me/522221743723?text=Hola%20Dra.%20Madaí,%20quiero%20información%20sobre%20ortodoncia."
+             class="btn btn-primary" target="_blank" rel="noopener" style="font-size:1rem; padding:1rem 2.5rem;">
+            ¿Quieres saber qué técnica es la ideal para ti? →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIOS ===================== -->
+  <section id="testimonios">
+    <div class="container">
+      <div class="testimonios-header fade-in">
+        <div class="tag">Testimonios</div>
+        <h2 class="section-title">Lo que dicen<br><span>mis pacientes</span></h2>
+        <p class="section-subtitle">La satisfacción de mis pacientes es mi mayor recompensa y mi motivación de cada día.</p>
+      </div>
+      <div class="testimonios-grid">
+        <div class="testimonio-card fade-in">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonio-text">
+            Llevé a mis dos hijos y a los dos los trató con una paciencia y cariño impresionantes.
+            Explica todo paso a paso, desde el diagnóstico hasta el plan de tratamiento. ¡Se nota
+            que le apasiona lo que hace!
+          </p>
+          <div class="testimonio-author">
+            <div class="author-avatar">M</div>
+            <div class="author-info">
+              <strong>María G.</strong>
+              <span>Mamá de 2 pacientes</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card fade-in" style="transition-delay:.1s">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonio-text">
+            Usó el sistema Carriere en mi tratamiento y la diferencia fue notable frente a lo que
+            me habían ofrecido en otros consultorios. Más rápido, menos molestias y el resultado
+            fue increíble. Totalmente recomendada.
+          </p>
+          <div class="testimonio-author">
+            <div class="author-avatar">R</div>
+            <div class="author-info">
+              <strong>Roberto F.</strong>
+              <span>Ortodoncia con sistema Carriere</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card fade-in" style="transition-delay:.2s">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonio-text">
+            Elegí los alineadores invisibles y fue la mejor decisión. La Dra. Madaí me presentó
+            el diagnóstico completo con mediciones y me explicó exactamente qué esperaría del
+            tratamiento. Transparencia y profesionalismo total.
+          </p>
+          <div class="testimonio-author">
+            <div class="author-avatar">A</div>
+            <div class="author-info">
+              <strong>Andrea P.</strong>
+              <span>Alineadores invisibles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section id="contacto">
+    <div class="container">
+      <div class="contacto-inner">
+        <div class="contacto-info fade-in">
+          <div class="tag">Contacto</div>
+          <h2 class="section-title">Agenda tu <span>primera consulta</span></h2>
+          <p class="contacto-body">
+            La atención es <strong>exclusivamente con cita previa</strong>. Da el primer paso
+            hacia la sonrisa que siempre soñaste — contáctame por teléfono o WhatsApp y con gusto
+            agendamos tu consulta en cualquiera de mis dos consultorios en Puebla.
+          </p>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-item-text">
+              <strong>Teléfono / WhatsApp</strong>
+              <a href="https://wa.me/522221743723" target="_blank">222 174 3723</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-item-text">
+              <strong>Correo Electrónico</strong>
+              <a href="mailto:madai@zerecero.com"><span class="__cf_email__" data-cfemail="107d71747179506a7562757375627f3e737f7d">madai@zerecero.com</span></a>
+            </div>
+          </div>
+          <!-- 📝 ACTUALIZAR CON HORARIOS REALES cuando la doctora los confirme -->
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div class="contact-item-text">
+              <strong>Citas previas solamente</strong>
+              <span>La atención es <em>exclusivamente con cita previa</em>.<br>
+              Llama o escribe por WhatsApp para apartar tu horario.</span>
+            </div>
+          </div>
+          <div class="ubicaciones">
+            <h3>📍 Mis Consultorios</h3>
+            <div class="ubicacion-card">
+              <span>📍 Consultorio 1 — Puebla</span>
+              <a href="https://maps.app.goo.gl/DqAaZj75aMUcgpw78" target="_blank" rel="noopener">
+                Ver en mapa →
+              </a>
+            </div>
+            <div class="ubicacion-card">
+              <span>📍 Consultorio 2 — Puebla</span>
+              <a href="https://maps.app.goo.gl/Bw8CGC8o3LhbKWb27" target="_blank" rel="noopener">
+                Ver en mapa →
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="contacto-form fade-in" style="transition-delay:.15s">
+          <h3>Solicita tu cita 😊</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" placeholder="Tu nombre completo" />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono / WhatsApp</label>
+              <input type="tel" id="telefono" placeholder="222 000 0000" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="servicio">¿Qué servicio te interesa?</label>
+            <select id="servicio">
+              <option value="" disabled selected>Selecciona un servicio</option>
+              <option>Ortodoncia / Brackets</option>
+              <option>Alineadores Invisibles</option>
+              <option>Limpieza Dental</option>
+              <option>Blanqueamiento</option>
+              <option>Consulta General</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje (opcional)</label>
+            <textarea id="mensaje" placeholder="Cuéntame un poco sobre lo que necesitas..."></textarea>
+          </div>
+          <button class="form-submit" onclick="enviarWhatsApp()">
+            <span>💬</span> Enviar por WhatsApp
+          </button>
+          <p style="text-align:center; font-size:.78rem; color:var(--gray); margin-top:.8rem;">
+            Tu información es confidencial y no se comparte con nadie.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo-wrap">
+            <img src="assets/logo-mb.png" alt="Logo Dra. Madaí Becerra" style="height:48px; filter:brightness(0) invert(1);" />
+            <div class="logo-text">
+              <strong style="color:white">Dra. Madaí Becerra</strong>
+              <span>Estomatóloga y Ortodoncista</span>
+            </div>
+          </div>
+          <p>
+            Transformando sonrisas con técnicas innovadoras, calidez humana y la vocación de quien
+            ama profundamente lo que hace. Puebla, México.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#sobre-mi">Sobre Mí</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#ortodoncia">Ortodoncia</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/522221743723" target="_blank">📱 222 174 3723</a></li>
+            <li><a href="mailto:madai@zerecero.com">✉️ <span class="__cf_email__" data-cfemail="4924282d282009332c3b2c2a2c3b26672a2624">madai@zerecero.com</span></a></li>
+            <li><a href="https://maps.app.goo.gl/DqAaZj75aMUcgpw78" target="_blank">📍 Consultorio 1</a></li>
+            <li><a href="https://maps.app.goo.gl/Bw8CGC8o3LhbKWb27" target="_blank">📍 Consultorio 2</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Dra. Madaí Becerra · Todos los derechos reservados</p>
+        <div class="social-links">
+          <!-- Actualiza los href con tus redes sociales reales -->
+          <a href="#" class="social-link" title="Instagram">📸</a>
+          <a href="#" class="social-link" title="Facebook">📘</a>
+          <a href="https://wa.me/522221743723" class="social-link" title="WhatsApp" target="_blank">💬</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLOAT ===================== -->
+  <a href="https://wa.me/522221743723?text=Hola%20Dra.%20Madaí,%20me%20gustaría%20obtener%20más%20información."
+     class="wa-float" target="_blank" rel="noopener">
+    <span class="wa-icon">💬</span>
+    Escríbeme ahora
+  </a>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    // ---------- Enable fade animations only when JS works ----------
+    document.documentElement.classList.add('js-ready');
+    document.body.classList.add('js-ready');
+
+    // ---------- Sticky header ----------
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ---------- Hamburger ----------
+    const hamburger = document.getElementById('hamburger');
+    const navList = document.getElementById('nav-list');
+    hamburger.addEventListener('click', () => {
+      navList.classList.toggle('open');
+    });
+    navList.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navList.classList.remove('open'));
+    });
+
+    // ---------- Fade-in on scroll ----------
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // ---------- Active nav link ----------
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('nav a:not(.btn)');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        if (window.scrollY >= section.offsetTop - 120) current = section.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+      });
+    });
+
+    // ---------- Form → WhatsApp ----------
+    function enviarWhatsApp() {
+      const nombre = document.getElementById('nombre').value.trim();
+      const telefono = document.getElementById('telefono').value.trim();
+      const servicio = document.getElementById('servicio').value;
+      const mensaje = document.getElementById('mensaje').value.trim();
+      if (!nombre || !telefono) {
+        alert('Por favor ingresa tu nombre y teléfono para continuar.');
+        return;
+      }
+      let text = `Hola Dra. M
